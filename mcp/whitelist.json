@@ -1,0 +1,8 @@
+{
+  "allowedPatterns": [
+    "https://app.slack.com/*",
+    "https://gspcloud.atlassian.net/*",
+    "https://sky-group.atlassian.net/*"
+  ],
+  "comment": "Add URL patterns here. Use * as wildcard. Only tabs matching these patterns will be accessible to the AI agent."
+}

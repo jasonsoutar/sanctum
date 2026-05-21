@@ -1,0 +1,27 @@
+{
+  "name": "chrome-mcp-poc",
+  "version": "1.0.0",
+  "description": "Minimal local MCP server for AI agents to browse whitelisted webpages via Chrome",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "daemon": "node dist/bridge-daemon.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "ws": "^8.20.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/ws": "^8.18.1",
+    "typescript": "^6.0.2",
+    "vitest": "^3.2.4"
+  }
+}
